@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kusak",
+  "compatibility_date": "2026-12-16",
+  "observability": {
+    "enabled": true
+  },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "kusak.tr", "custom_domain": true },
+    { "pattern": "www.kusak.tr", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "."
+  }
+}
